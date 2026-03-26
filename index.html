@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SaveBite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🍃 SaveBite</h1>
+<p>Smart Food Waste Reduction System</p>
+
+<div id="roleSelection">
+<h2>Select Your Role</h2>
+
+<button onclick="showRole('owner')">🧑‍💼 Grocery Owner</button>
+<button onclick="showRole('customer')">🛒 Customer</button>
+<button onclick="showRole('ngo')">🤝 NGO</button>
+</div>
+
+<div class="container">
+
+<div id="ownerSection" style="display:none;">
+
+<button onclick="goBack()">⬅ Back</button>
+
+<h2>Add Product</h2>
+<input type="text" id="name" placeholder="Product Name">
+<input type="number" id="price" placeholder="Price">
+<input type="number" id="expiry" placeholder="Days to Expiry">
+
+<button onclick="addProduct()">Add Product</button>
+<button onclick="notifyUser()">Send Notification</button>
+
+<h2>📊 Store Dashboard</h2>
+<table>
+<tr>
+<th>Name</th>
+<th>Price</th>
+<th>Expiry</th>
+<th>Discount</th>
+<th>New Price</th>
+</tr>
+<tbody id="tableData"></tbody>
+</table>
+
+<h2>🌍 Impact</h2>
+<p id="impact">0 items saved</p>
+
+</div>
+
+<div id="customerSection" style="display:none;">
+
+<button onclick="goBack()">⬅ Back</button>
+
+<h2>🔥 Today’s Best Deals</h2>
+<div id="customerView"></div>
+
+</div>
+
+<div id="ngoSection" style="display:none;">
+
+<button onclick="goBack()">⬅ Back</button>
+
+<h2>🤝 NGO Donations</h2>
+<div id="ngoView"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
